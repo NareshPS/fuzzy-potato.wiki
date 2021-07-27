@@ -1,1 +1,0 @@
-# We experiment with kernel sizes
